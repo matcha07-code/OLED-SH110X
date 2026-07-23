@@ -1,0 +1,3 @@
+Simulasi menghidupkan OLED
+- siapkan 4 kabel jumper
+-hubungan sesuai pinout pada board 
