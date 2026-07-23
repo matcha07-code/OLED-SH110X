@@ -1,3 +1,4 @@
 Simulasi menghidupkan OLED
 - siapkan 4 kabel jumper
 -hubungan sesuai pinout pada board 
+-gunakan serial monitor untuk cek address
